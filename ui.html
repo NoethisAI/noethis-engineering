@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Noethis Engineering | Independent example</title><link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script></head>
+<body>
+<header class="top"><div><b>NOETHIS</b><span> / engineering</span></div><nav aria-label="Example sections"><a href="#measurements">Measurements</a><a href="#checks">Boundary checks</a></nav></header>
+<main>
+<section class="intro"><div><p class="caption">INDEPENDENT EQUIPMENT EXAMPLE</p><h1>Inspect results.<br>Verify failure behavior.</h1><p>Explore a conventional local measurement service, structured numerical output and explicit rejection of invalid requests.</p></div><aside class="service"><span>Loopback service</span><strong id="health" role="status">Checking…</strong><small>Health response only; not production availability.</small><button class="secondary" id="health-check" type="button">Check service</button></aside></section>
+<div class="notice"><strong>Fictional equipment data</strong><span>Standalone HTTP and SQLite example. Scope labels simulate request filtering; they are not authentication. No AI model, healthcare data or proprietary implementation.</span></div>
+<section id="measurements" class="card">
+<div class="section-head"><div><h2>Measurement workspace</h2><p>Inspect the recorded values and descriptive summary for one asset.</p></div><div class="controls"><label for="asset">Example asset<select id="asset"><option value="north">North · N-101</option><option value="south">South · S-201</option></select></label><button id="load" type="button">Read measurements</button></div></div>
+<p id="status" class="state" role="status">Waiting for service…</p>
+<div id="summary" class="grid"></div>
+<div class="scroll"><table><caption>Recorded fictional measurements</caption><thead><tr><th scope="col">Asset</th><th scope="col">Observed at (UTC)</th><th scope="col">Temperature</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="notes">A deterministic count, mean and range are computed over stored readings. No trends or future values are inferred.</p>
+</section>
+<section id="checks" class="card">
+<div class="section-head"><div><h2>Request boundary checks</h2><p>Exercise the actual local API using three read-only requests. Inspect expected versus observed HTTP responses.</p></div><button id="run-checks" type="button">Run boundary checks</button></div>
+<div class="scroll"><table><caption>Expected and observed response</caption><thead><tr><th scope="col">Request</th><th scope="col">Expected</th><th scope="col">Observed</th><th scope="col">Result</th></tr></thead><tbody id="check-rows"><tr><td colspan="4">Select an asset and run the checks.</td></tr></tbody></table></div>
+<p class="state" id="check-status" role="status">Not run</p><p class="notes">A matched rejection demonstrates only this example's request-handling rule. It is not evidence of production authorization, security or AI risk reduction.</p>
+</section>
+<section class="method"><h2>Reproduce the evaluation</h2><p>Use the repository README to run unit and loopback HTTP checks, a chronological constructed-trend comparison, and a direct SQLite summary benchmark. These are separate from this browser UI and from the private healthcare prototype.</p></section>
+</main><footer>Noethis · Independent fictional engineering example</footer>
+</body></html>

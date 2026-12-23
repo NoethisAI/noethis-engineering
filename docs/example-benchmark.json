@@ -1,0 +1,21 @@
+{
+  "environment": {
+    "os": "Darwin",
+    "architecture": "arm64",
+    "python": "3.15.2"
+  },
+  "path": "in-process dispatch, SQLite summary of three fictional rows, no HTTP or model",
+  "warmups": 20,
+  "observations": 200,
+  "median_ms": 0.0612,
+  "p95_nearest_rank_ms": 0.0712,
+  "max_ms": 0.0798,
+  "evaluation": {
+    "train_count": 24,
+    "test_count": 8,
+    "constant_last_train_mae": 2.4,
+    "linear_trend_mae": 0.194783,
+    "unit": "invented units",
+    "data": "constructed deterministic trend; descriptive only"
+  }
+}
