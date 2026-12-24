@@ -10,13 +10,13 @@ Noethis investigates local-first intelligence for risk-sensitive domains. The pr
 
 ## V1 verification and performance
 
-Historical observations from the separate private research candidate:
+Final isolated regression counts and earlier, separately measured private research observations:
 
 | Metric | Observed result | Scope |
 |---|---:|---|
-| Python non-database regression | 6,481 passed | 105 skipped, including 34 database-related |
-| Frontend regression | 1,753 passed | One opt-in browser check skipped |
-| **Combined main-run passes** | **8,234** | Ten Python subtests passed separately; excluded |
+| Python non-database regression | 6,542 passed | 105 skipped, including 34 database-related |
+| Frontend regression | 1,755 passed | One opt-in browser check skipped |
+| **Combined main-run passes** | **8,297** | Ten Python subtests passed separately; excluded |
 | Scripted browser readiness below 1 s | **180/180** | 20 observations on each of nine paths |
 | Browser path-level p95 | **48.9–76.8 ms** | Nearest-rank p95 per path |
 | Slowest browser observation | 539.9 ms | Same run |
@@ -30,6 +30,30 @@ Historical observations from the separate private research candidate:
 The later audit correction reproduced 61 synthetic activity rows in its exported CSV and recorded 1,755 frontend passes, one opt-in skip and three relay unit-test passes. Those overlapping regression runs are not added to the headline. Neither the earlier timings nor memory numbers are attributed to this changed build. The activity exercise does not establish authenticated identity, durable access logs or compliance.
 
 These development observations are not model-quality or production-deployment claims and cannot be reproduced from the equipment example below. No independent clinical quality, hallucination-rate, total model-resident memory ceiling or end-to-end generation guarantee is asserted.
+
+## Local generation and interpretation evaluation
+
+The following measurements come from a bounded fictional interpretation pilot on one development Mac. They are separate from the fixed-answer browser tests and the reproducible equipment example.
+
+| Selected research configuration | Observation |
+|---|---:|
+| Jointly supported first warm responses | **12/12** |
+| Checked warm median / nearest-rank p95 | **316 / 323 ms** |
+| First streamed content, median | 143 ms |
+| Immediate repeat, median | 201 ms |
+| Cold checked median | 1,106 ms |
+| Sampled model-process tree RSS, maximum | 3.98 GB |
+| Sampled process-tree physical footprint, maximum | 1.31 GB |
+| Reported post-call device allocation | 3.15 GB |
+| Logical referenced model storage | 3.32 GB |
+
+Four configurations ran twelve distinct first warm questions each, twelve immediate repeats each, two cold controls each, and four intentional no-generation controls each. Across the configurations, all 48 initial and 48 repeated warm generations completed structural checks in under one second. Both masked development reviewers supported 29/48 initial explanations; seven were disputed and twelve were jointly unsupported. All sixteen mandatory missing-evidence controls withheld generation. Cold calls exceeded one second and were excluded from semantic scoring. All repeats matched their initial output; they are dependent observations and do not establish a cache-hit rate.
+
+The selected result is a small development sample across four constructed families. The nearest-rank p95 on twelve observations is the maximum. The pilot evaluates a short, bounded explanation with supplied evidence. It excludes independent retrieval accuracy, arbitrary questions and clinical delivery. Sampled memory, device allocation and logical storage are separate counters; memory measurements may overlap and transient peaks may be missed. No complete application memory ceiling is established.
+
+Earlier exploratory tests exposed limitations that remain relevant. A separate short-decision study recorded 28/36 correct broad decisions, with four unsupported selections and four unnecessary deferrals. A different constructed transfer study matched the required evidence for 4/12 answerable inputs and withheld all 12 mandatory negative controls. Neither study can be pooled with the final explanation pilot.
+
+Future work requires independent held-out tasks, broader coverage of unsupported and ambiguous questions, and system-level qualification of live generation, access control, memory and latency. The public repository does not contain the research models, private evaluation inputs or implementation recipes.
 
 ## A reproducible public engineering example
 
